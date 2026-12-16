@@ -1,312 +1,309 @@
-<h1 align="center">Hi 👋, I'm Gayatri Thakare</h1>
+# 👋 Hi, I'm Gayatri Thakare
 
-<h3 align="center">
-Frontend Developer • React.js Developer • JavaScript Developer
-</h3>
+\<h3 align="center">   AI Full Stack Developer | React.js | Node.js | JavaScript | AI Integration \</h3>
 
-<p align="center">
-Building Modern • Responsive • User-Friendly Web Applications
-</p>
+\<p align="center">   Building Modern Web Applications & Exploring AI-Powered Solutions 🚀 \</p>
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3000&pause=1200&color=3B82F6&center=true&vCenter=true&width=800&lines=Frontend+Developer;React.js+Developer;JavaScript+Developer;Building+Modern+UI;Responsive+Web+Applications;Always+Learning+New+Technologies;Open+To+Work" />
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.herokuapp.com?font=Poppins&size=23&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&width=850&lines=AI+Full+Stack+Developer;React.js+%26+JavaScript+Developer;Node.js+%26+Express.js;AI+Application+Development;Building+Intelligent+Web+Applications;Always+Learning+%26+Building](https://readme-typing-svg.herokuapp.com?font=Poppins\&size=23\&duration=3000\&pause=1000\&color=3B82F6\&center=true\&vCenter=true\&width=850\&lines=AI+Full+Stack+Developer;React.js+%26+JavaScript+Developer;Node.js+%26+Express.js;AI+Application+Development;Building+Intelligent+Web+Applications;Always+Learning+%26+Building)" /> \</p>
 
-<p align="center">
-
-<a href="https://portfolio-e5m1.vercel.app/">
-<img src="https://img.shields.io/badge/🌐 Portfolio-Visit-2563EB?style=for-the-badge"/>
-</a>
-
-<a href="https://modern-ecommerce-virid.vercel.app/">
-<img src="https://img.shields.io/badge/🛒 Nexora-Live-success?style=for-the-badge"/>
-</a>
-
-<a href="mailto:gayatrithakare128@gmail.com">
-<img src="https://img.shields.io/badge/📧 Gmail-Contact-EA4335?style=for-the-badge"/>
-</a>
-
-<a href="https://www.linkedin.com/in/gayatrithakare12/">
-<img src="https://img.shields.io/badge/💼 LinkedIn-Connect-0077B5?style=for-the-badge"/>
-</a>
-
-</p>
+\<p align="center">   \<a href="[https://portfolio-e5m1.vercel.app/](https://portfolio-e5m1.vercel.app/)">     \<img src="[https://img.shields.io/badge/🌐\_Portfolio-Visit-2563EB?style=for-the-badge](https://img.shields.io/badge/🌐_Portfolio-Visit-2563EB?style=for-the-badge)" />   \</a>   \<a href="[https://www.linkedin.com/in/gayatrithakare12/](https://www.linkedin.com/in/gayatrithakare12/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:gayatrithakare128\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail)" />   \</a> \</p>
 
 ---
 
 # 👩‍💻 About Me
 
-I'm a **Frontend Developer and MCA graduate** passionate about building fast, responsive and user-friendly web applications.
+I'm an **MCA Graduate (2026) and Aspiring AI Full Stack Developer** passionate about building modern, scalable and intelligent web applications.
 
-I specialize in **React.js, JavaScript, HTML, CSS and Tailwind CSS**, with hands-on experience in building reusable components, integrating REST APIs, managing application state and creating responsive user interfaces.
+I have hands-on experience in frontend development using **React.js, JavaScript, TypeScript and Tailwind CSS**, along with practical exposure to backend development using **Node.js, Express.js and MongoDB**.
 
-Through internships and personal projects, I have gained practical experience turning requirements into functional web experiences and working with modern development workflows.
+I enjoy developing end-to-end application workflows, integrating REST APIs, managing application state and exploring how Generative AI can enhance modern web applications.
 
-I enjoy solving frontend problems, learning new technologies and continuously improving the way I build and structure web applications.
+Through internships and personal projects, I have gained experience working with real-world application requirements, reusable components, API integrations, debugging and modern development workflows.
 
-🎯 Currently looking for opportunities as a **Frontend Developer, React.js Developer, JavaScript Developer, Web Developer or Junior Software Engineer.**
+Currently, I'm expanding my expertise in **Full Stack Development, AI Application Development and AI-powered automation systems**.
+
+🎯 **Career Interests:** AI Full Stack Developer | AI Application Developer | Full Stack Developer | Junior Software Engineer.
 
 ---
 
 # 🚀 Quick Highlights
 
-- 🎓 MCA Graduate — 2026
-- 💻 Frontend Developer specializing in React.js
-- 🧑‍💻 Completed 3 Web Development / Frontend Internships
-- 🎨 Passionate about Modern UI Development
-- 📱 Responsive Web Development
-- ⚡ REST API Integration
-- 🔄 State Management with React Query & Zustand
-- 🚀 Live Projects Deployed on Vercel
-- 🎯 Open to Frontend Developer Opportunities
+- 🎓 MCA Graduate – University of Mumbai (2026)
+- 💻 Hands-on experience with React.js and JavaScript
+- ⚙️ Learning and building with Node.js, Express.js and MongoDB
+- 🤖 Exploring Generative AI and AI Application Development
+- 🚀 Building AI-powered workflow automation applications
+- 🧑‍💻 Completed 3 Web Development Internships
+- 🌐 Developed and deployed multiple web applications
+- 🔗 Experience with REST APIs and third-party integrations
+- 📚 Continuously learning modern full-stack and AI technologies
+- 💼 Open to Full-Time Software Development Opportunities
 
 ---
 
-# 🌐 Connect With Me
+# 🛠️ Tech Stack
 
-<p align="center">
+## 🎨 Frontend Development
 
-<a href="mailto:gayatrithakare128@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="45"/>
-</a>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite](https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite)" />
+\</p>
 
-<a href="https://www.linkedin.com/in/gayatrithakare12/">
-<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
-</a>
-
-<a href="https://portfolio-e5m1.vercel.app/">
-<img src="https://skillicons.dev/icons?i=vercel" height="45"/>
-</a>
-
-<a href="https://github.com/GayatriThakare1216">
-<img src="https://skillicons.dev/icons?i=github" height="45"/>
-</a>
-
-</p>
-
----
-
-# 💻 Tech Stack
-
-## 🎨 Frontend
-
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs,tailwind"/>
-</p>
-
-## ⚙️ Backend & Database
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,django,postgres"/>
-</p>
-
-## 🛠️ Tools & Deployment
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,vercel"/>
-</p>
-
-## 📚 Libraries & Concepts
-
-- React Query
+- React.js
+- JavaScript (ES6+)
+- TypeScript
+- HTML5 & CSS3
+- Tailwind CSS
 - Zustand
-- React Hook Form
-- Zod
-- REST APIs
-- Context API
+- TanStack Query
+- Responsive Web Design
 - Component-Based Architecture
-- Responsive Web Development
-- UI/UX Implementation
-- Performance Optimization
-- Debugging
-- Agile Development
-- Clean & Modular Coding
+
+## ⚙️ Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
+\</p>
+
+- Node.js
+- Express.js
+- REST API Development
+- API Integration
+- Backend Fundamentals
+- Authentication Concepts
+
+## 🗄️ Database
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb](https://skillicons.dev/icons?i=mongodb)" />
+\</p>
+
+- MongoDB
+- Mongoose
+- CRUD Operations
+- Database Fundamentals
+- SQL Fundamentals
+
+## 🤖 AI & Application Development
+
+- Generative AI Integration
+- LLM API Integration
+- AI-Powered Application Workflows
+- AI Workflow Automation
+- Prompt Engineering Fundamentals
+- AI Application Development
+
+## 🛠️ Tools & Technologies
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,python](https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,python)" />
+\</p>
+
+- Git & GitHub
+- VS Code
+- Postman
+- Vite
+- Vercel
+- Python Fundamentals
 
 ---
 
 # 🚀 Featured Projects
 
-## 🛒 Nexora – Modern E-Commerce Platform
+## 🤖 1. FlowPilot AI – AI Workflow Automation Platform
 
-A modern React-based e-commerce application focused on responsive design, reusable components and a smooth shopping experience.
+An AI-powered workflow automation application designed to create and manage intelligent workflows through a visual node-based interface.
 
-### ✨ Features
+### ✨ Key Features
 
-- Product Listing
-- Category Filtering
+- Visual Workflow Builder
+- Trigger-Based Workflow Execution
+- AI Processing Nodes
+- Conditional Workflow Logic
+- Action-Based Workflow Steps
+- Node-Based Workflow Connections
+- AI Integration
+- Interactive Workflow Canvas
+
+### 🛠️ Tech Stack
+
+`React 19` `JavaScript` `Tailwind CSS v4` `XYFlow` `Node.js` `AI Integration`
+
+**Focus:** AI Application Development | Workflow Automation | Full Stack Development
+
+---
+
+## 📅 2. Appointment Booking SaaS
+
+A service-based appointment booking platform developed during my internship, designed to simplify appointment scheduling and business workflows.
+
+### ✨ Key Features
+
+- Business-Based Appointment Booking
+- Service Selection
+- Staff Selection
+- Date & Time Slot Selection
+- Responsive User Interface
+- REST API Integration
+- Reusable React Components
+
+### 🛠️ Tech Stack
+
+`React.js` `JavaScript` `Tailwind CSS` `REST APIs`
+
+🔗 **GitHub Repository**
+
+[https://github.com/gayatripixel/Appointment-Booking-SaaS](https://github.com/gayatripixel/Appointment-Booking-SaaS)
+
+---
+
+## 🛒 3. Nexora – Modern E-Commerce Application
+
+A modern and responsive e-commerce application featuring product discovery, shopping cart management and interactive shopping experiences.
+
+### ✨ Key Features
+
+- Product Listing & Filtering
 - Search Functionality
-- Wishlist
 - Shopping Cart
-- Product Details Modal
+- Wishlist Management
+- User Authentication
 - Dark / Light Theme
-- React Query
-- Zustand State Management
-- Fully Responsive UI
+- Admin Functionality
+- Server State Management
+- Responsive Design
 
-### 🛠 Tech Stack
+### 🛠️ Tech Stack
 
-`React.js`  
-`JavaScript`  
-`Tailwind CSS`  
-`React Query`  
-`Zustand`  
-`Vercel`
-
-### 🔗 Links
+`React.js` `JavaScript` `Tailwind CSS` `Zustand` `TanStack Query` `Vite`
 
 🌐 **Live Demo**
 
-https://modern-ecommerce-virid.vercel.app/
+[https://modern-ecommerce-virid.vercel.app/](https://modern-ecommerce-virid.vercel.app/)
 
-💻 **GitHub**
+💻 **GitHub Repository**
 
-https://github.com/GayatriThakare1216/modern-ecommerce
-
----
-
-## 📅 Smart Appointment Booking SaaS
-
-A full-stack appointment booking platform developed during my internship for service-based businesses.
-
-### ✨ Features
-
-- User Authentication
-- Appointment Booking
-- Business Dashboard
-- Service Management
-- Responsive UI
-- REST API Integration
-- Analytics Dashboard
-- Revenue Tracking
-- Team Salary Reports
-
-### 🛠 Tech Stack
-
-`React.js`  
-`JavaScript`  
-`Tailwind CSS`  
-`Python`  
-`Django`  
-`PostgreSQL`  
-`REST API`
-
-### 🔗 GitHub
-
-https://github.com/GayatriThakare1216/Appointment-Booking-SaaS
+[https://github.com/GayatriThakare1216/modern-ecommerce](https://github.com/GayatriThakare1216/modern-ecommerce)
 
 ---
 
-# 💼 Experience
+## 📊 4. ExpenseTrack – Finance Dashboard
 
-## Web Development Intern
+A responsive finance dashboard designed to visualize and track expenses through interactive charts and reusable UI components.
 
-### Zidio Development
+### ✨ Key Features
 
-**25 June 2026 – 25 August 2026**
+- Expense Tracking Interface
+- Interactive Data Visualization
+- Charts using Chart.js
+- Dark / Light Theme
+- Responsive Dashboard
+- Reusable Components
 
-Contributed to responsive web application development with exposure to UI/UX implementation, API integration, clean and modular coding, debugging, performance optimization, documentation and Agile development practices.
+### 🛠️ Tech Stack
 
-### Key Contributions
-
-- Contributed to responsive web application development
-- Worked on UI/UX implementation
-- Integrated third-party APIs and backend services
-- Followed clean and modular coding practices
-- Participated in debugging and performance optimization
-- Supported project documentation
-- Followed Agile development methodologies
+`React.js` `JavaScript` `Tailwind CSS` `Chart.js`
 
 ---
 
-## Frontend Developer Intern
+# 💼 Professional Experience
 
-### SMART ACCESS
+## Web Developer Intern – Zidio Development
 
-**7 February 2026 – 3 June 2026**
+**June 2026 – August 2026 | Remote**
 
-Contributed to the development of a Smart Appointment Booking SaaS application by building responsive user interfaces, reusable React components and integrating REST APIs.
+- Developed responsive web interfaces using React.js and JavaScript.
+- Built reusable UI components.
+- Integrated REST APIs.
+- Worked with Tailwind CSS.
+- Practiced debugging and Git-based development workflows.
 
-### Key Contributions
+## Frontend Developer Intern – SMART ACCESS
 
-- Developed responsive React.js interfaces
-- Built reusable UI components
-- Integrated REST APIs
-- Implemented responsive layouts
-- Worked on appointment booking workflows
-- Contributed to frontend features
-- Worked in a real-world development environment
+**February 2026 – June 2026 | Remote**
 
----
+- Contributed to an appointment-booking SaaS application.
+- Developed responsive interfaces using React.js.
+- Built reusable components and booking workflows.
+- Integrated REST APIs.
+- Worked on service, staff, date and time-slot selection.
 
-## Web Developer Intern
+## Web Developer Intern – THE PIXEL MIND
 
-### THE PIXEL MIND
+**August 2025 – February 2026 | Remote**
 
-**6 August 2025 – 5 February 2026**
-
-Worked on real-world web development projects and contributed to building responsive digital solutions using modern frontend technologies.
-
-### Key Contributions
-
-- Developed responsive interfaces using **Next.js, React.js and Tailwind CSS**
-- Built reusable UI components
-- Worked with database management
-- Used Git and deployment workflows
-- Collaborated with the development team
+- Developed responsive web interfaces.
+- Worked with React.js, Next.js and Tailwind CSS.
+- Built reusable UI components.
+- Practiced debugging, Git and deployment workflows.
 
 ---
 
-# 💡 Core Skills
+# 🎓 Education
 
-### Frontend Development
+**Master of Computer Applications (MCA)**
+NCRD's Sterling Institute of Navi Mumbai – University of Mumbai
+2024 – 2026
 
-- React.js
-- JavaScript (ES6+)
-- HTML5
-- CSS3
-- Tailwind CSS
-- Next.js
-
-### State & Data Management
-
-- React Query
-- Zustand
-- Context API
-- REST API Integration
-
-### Forms & Validation
-
-- React Hook Form
-- Zod
-
-### Backend & Database
-
-- Python
-- Django
-- PostgreSQL
-
-### Tools & Practices
-
-- Git
-- GitHub
-- Vercel
-- Responsive Web Development
-- UI/UX Implementation
-- Debugging
-- Performance Optimization
-- Agile Development
-- Component-Based Architecture
+**Bachelor of Science in Information Technology (BSc IT)**
+B. K. Birla College of Arts, Science & Commerce
+2021 – 2024
 
 ---
 
 # 📚 Currently Learning
 
-```text
-✔ Advanced React.js
-✔ Next.js
-✔ TypeScript
-✔ Frontend Architecture
-✔ Performance Optimization
-✔ Production-Ready UI
-✔ Accessibility
-✔ Clean Code Principles
+My current learning roadmap focuses on becoming a stronger Full Stack and AI Application Developer.
+
+- Node.js & Express.js
+- MongoDB & Mongoose
+- Backend API Development
+- Authentication & Authorization
+- PostgreSQL & SQL
+- Python Fundamentals
+- Generative AI & LLM APIs
+- Prompt Engineering
+- Embeddings & Vector Databases
+- Retrieval-Augmented Generation (RAG)
+- AI Agents & Tool Calling
+- Production-Ready AI Applications
+
+---
+
+# 🎯 Career Goals
+
+I'm focused on developing practical skills in Full Stack Engineering and AI Application Development.
+
+My goal is to build applications that combine modern frontend experiences, reliable backend systems and intelligent AI-powered features.
+
+**Currently Open to Full-Time Opportunities:**
+
+- AI Full Stack Developer
+- AI Application Developer
+- Junior Full Stack Developer
+- React.js Developer
+- Junior Software Engineer
+
+📍 Location: Maharashtra, India
+
+---
+
+# 🤝 Let's Connect
+
+I'm always interested in connecting with developers, recruiters, tech professionals and people working on exciting software and AI projects.
+
+\<p align="center">
+&#x20; \<a href="[https://www.linkedin.com/in/gayatrithakare12/](https://www.linkedin.com/in/gayatrithakare12/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Gayatri_Thakare-0077B5?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Gayatri_Thakare-0077B5?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/GayatriThakare1216](https://github.com/GayatriThakare1216)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-GayatriThakare1216-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-GayatriThakare1216-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+&#x20; \<a href="[https://portfolio-e5m1.vercel.app/](https://portfolio-e5m1.vercel.app/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge&logo=vercel](https://img.shields.io/badge/Portfolio-Explore-2563EB?style=for-the-badge\&logo=vercel)" />
+&#x20; \</a>
+\</p>
+
+\<p align="center">
+&#x20; \<b>💡 Learn. Build. Integrate AI. Innovate. 🚀\</b>
+\</p>
