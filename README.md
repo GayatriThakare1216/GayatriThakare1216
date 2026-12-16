@@ -71,18 +71,6 @@ I started with frontend development and gradually expanded my skills toward back
 
 ## 🚀 Featured Projects
 
-### 🤖 FlowPilot AI — AI Workflow Automation
-
-A visual workflow automation application designed to create and connect intelligent automation processes through an interactive node-based interface.
-
-**Key Features**
-- Visual workflow builder with connected nodes and edges
-- Trigger, AI processing, condition, and action nodes
-- Interactive workflow canvas
-- Backend API integration
-
-**Tech:** React 19 · JavaScript · Tailwind CSS v4 · XYFlow · Node.js · AI Integration
-
 ### 📅 Appointment Booking SaaS
 
 An appointment-booking application designed for service-based businesses.
@@ -191,19 +179,6 @@ I'm looking for opportunities where I can contribute to real-world products, col
 - Junior Full Stack Developer
 - React.js Developer
 - Junior Software Engineer
-
----
-
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=GayatriThakare1216&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GayatriThakare1216&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=GayatriThakare1216&theme=tokyonight&hide_border=true" />
-</p>
 
 ---
 
